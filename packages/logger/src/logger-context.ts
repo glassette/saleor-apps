@@ -79,12 +79,8 @@ export class LoggerContext {
 
 export const wrapWithLoggerContext = (handler: NextApiHandler, loggerContext: LoggerContext) => {
   return (req: NextApiRequest, res: NextApiResponse) => {
-    console.log(JSON.stringify(req.headers));
-
     return loggerContext.wrapNextApiHandler(() => {
       const saleorApiUrl = req.headers[SALEOR_API_URL_HEADER] as string;
-
-      console.log(JSON.stringify(req.headers));
       const saleorEvent = req.headers[SALEOR_EVENT_HEADER] as string;
       const path = req.url as string;
 

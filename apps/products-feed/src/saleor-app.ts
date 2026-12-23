@@ -1,4 +1,3 @@
-/* eslint-disable no-console */
 import { APL } from "@saleor/app-sdk/APL";
 import { DynamoAPL } from "@saleor/app-sdk/APL/dynamodb";
 import { EnvAPL } from "@saleor/app-sdk/APL/env";
@@ -62,9 +61,6 @@ switch (aplType) {
   }
 
   case "env":
-    console.log(process.env.SALEOR_APP_TOKEN);
-    console.log(process.env.SALEOR_APP_ID);
-    console.log(process.env.SALEOR_API_URL);
     apl = new EnvAPL({
       env: {
         /**
