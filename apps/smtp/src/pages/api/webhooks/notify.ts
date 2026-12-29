@@ -32,6 +32,8 @@ const handler: NextJsWebhookHandler<NotifySubscriptionPayload> = async (req, res
 
   const { payload, authData } = context;
 
+  logger.info("Webhook payload", JSON.stringify(payload, null, 2));
+
   const { channel_slug: channel, recipient_email: recipientEmail } = payload.payload;
 
   /**

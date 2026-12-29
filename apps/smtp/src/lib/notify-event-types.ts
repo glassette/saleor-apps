@@ -5,6 +5,7 @@ export const notifyEventMapping: Record<string, MessageEventTypes> = {
   account_confirmation: "ACCOUNT_CONFIRMATION",
   account_delete: "ACCOUNT_DELETE",
   account_password_reset: "ACCOUNT_PASSWORD_RESET",
+  account_staff_reset_password: "ACCOUNT_SET_STAFF_PASSWORD",
   account_change_email_request: "ACCOUNT_CHANGE_EMAIL_REQUEST",
   account_change_email_confirm: "ACCOUNT_CHANGE_EMAIL_CONFIRM",
   order_fulfillment_update: "ORDER_FULFILLMENT_UPDATE",

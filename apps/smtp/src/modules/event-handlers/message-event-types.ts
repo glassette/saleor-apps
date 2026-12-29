@@ -1,6 +1,7 @@
 export const messageEventTypes = [
   "ACCOUNT_CHANGE_EMAIL_CONFIRM",
   "ACCOUNT_CHANGE_EMAIL_REQUEST",
+  "ACCOUNT_SET_STAFF_PASSWORD",
   "ACCOUNT_CONFIRMATION",
   "ACCOUNT_DELETE",
   "ACCOUNT_PASSWORD_RESET",
@@ -23,6 +24,7 @@ export const messageEventTypesLabels: Record<MessageEventTypes, string> = {
   ACCOUNT_CONFIRMATION: "Customer account confirmation",
   ACCOUNT_DELETE: "Customer account delete request",
   ACCOUNT_PASSWORD_RESET: "Customer account password reset request",
+  ACCOUNT_SET_STAFF_PASSWORD: "Customer account staff password reset",
   GIFT_CARD_SENT: "Gift card sent",
   INVOICE_SENT: "Invoice sent",
   ORDER_CANCELLED: "Order cancelled",
