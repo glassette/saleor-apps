@@ -38,6 +38,10 @@ export type NotifySubscriptionPayload = {
       payload: NotifyPayloadAccountPasswordReset;
     }
   | {
+      notify_event: "account_staff_reset_password";
+      payload: NotifyPayloadAccountPasswordReset;
+    }
+  | {
       notify_event: "account_change_email";
       payload: NotifyPayloadAccountChangeEmailRequest;
     }
