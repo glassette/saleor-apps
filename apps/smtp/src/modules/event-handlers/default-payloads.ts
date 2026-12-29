@@ -584,6 +584,7 @@ export const examplePayloads: Record<MessageEventTypes, any> = {
   ACCOUNT_CONFIRMATION: accountConfirmationPayload,
   ACCOUNT_DELETE: accountDeletePayload,
   ACCOUNT_PASSWORD_RESET: accountPasswordResetPayload,
+  ACCOUNT_SET_STAFF_PASSWORD: accountPasswordResetPayload,
   GIFT_CARD_SENT: giftCardSentPayload,
   INVOICE_SENT: invoiceSentPayload,
   ORDER_CANCELLED: orderCancelledPayload,
