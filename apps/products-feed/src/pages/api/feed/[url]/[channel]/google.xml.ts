@@ -54,6 +54,8 @@ const withErrorHandler = (
     try {
       return await handler(req, res);
     } catch (error) {
+      // eslint-disable-next-line no-console
+      console.log("Unhandled error in feed handler", JSON.stringify(error));
       logger.error("Unhandled error in feed handler", { error: error });
 
       if (!res.headersSent) {
@@ -196,7 +198,7 @@ export const handler = async (req: NextApiRequest, res: NextApiResponse) => {
     shopName = shopDetails.shopName;
     shopDescription = shopDetails.shopDescription;
   } catch (error) {
-    logger.error("Could not fetch the shop details");
+    logger.error("Could not fetch the shop details", error);
 
     return res.status(500).json({ error: "Could not fetch the shop details" });
   }
